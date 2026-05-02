@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>ImunoSaúde | Home</title>
+    <!-- CSS da biblioteca de Toast -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Imuno<span>Saúde</span></div>
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="page2.html">Quem Somos</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="hero">
+        <h1>Sua saúde começa com a prevenção.</h1>
+        <p>Especialistas em imunização de alta performance.</p>
+
+        <!-- Nova Seção de Calendários (Atividade 3) -->
+        <section class="calendar-section">
+            <h2>Consultar Calendários de Vacinação</h2>
+            <div class="calendar-buttons">
+                <button onclick="simularErroReq('Infantil')">Calendário Infantil</button>
+                <button onclick="simularErroReq('Adulto')">Calendário Adulto</button>
+                <button onclick="simularErroReq('Idoso')">Calendário Idoso</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ImunoSaúde</p>
+        <a href="contato.html">Fale Conosco</a>
+    </footer>
+
+    <!-- Script da biblioteca de Toast -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
